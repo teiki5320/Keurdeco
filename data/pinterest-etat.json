@@ -2600,6 +2600,51 @@
       "board_id": "1085719491358932127",
       "publie_le": "2026-11-30",
       "publie_a": "2026-11-30T15:27:46.700Z"
+    },
+    {
+      "id": "conseil-linge-de-lit-africain-1",
+      "slug": "conseil-linge-de-lit-africain",
+      "pin_id": "1085719422766419381",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-16",
+      "publie_a": "2026-12-16T15:24:10.315Z"
+    },
+    {
+      "id": "conseil-tissu-ndop-1",
+      "slug": "conseil-tissu-ndop",
+      "pin_id": "1085719422766419385",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-16",
+      "publie_a": "2026-12-16T15:24:12.603Z"
+    },
+    {
+      "id": "indigo-adire-histoire-1",
+      "slug": "indigo-adire-histoire",
+      "pin_id": "1085719422766419388",
+      "tableau": "indigo",
+      "board_id": "1085719491358943581",
+      "publie_le": "2026-12-16",
+      "publie_a": "2026-12-16T15:24:14.919Z"
+    },
+    {
+      "id": "conseil-nettoyer-laiton-bronze-1",
+      "slug": "conseil-nettoyer-laiton-bronze",
+      "pin_id": "1085719422766419392",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-16",
+      "publie_a": "2026-12-16T15:24:17.238Z"
+    },
+    {
+      "id": "conseil-rideaux-deco-africaine-1",
+      "slug": "conseil-rideaux-deco-africaine",
+      "pin_id": "1085719422766419396",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-16",
+      "publie_a": "2026-12-16T15:24:19.454Z"
     }
   ]
 }
