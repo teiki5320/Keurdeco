@@ -35,8 +35,8 @@ const dates = readdirSync(DOSSIER)
 const date = prochainLundi(dates, new Intl.DateTimeFormat('fr-CA', { timeZone: 'Europe/Paris' }).format(new Date()));
 
 const commun = `titre: "À COMPLÉTER"
-# 70 à 180 caractères : c'est aussi le chapô et la description pour Google et Pinterest.
-description: "À COMPLÉTER : une phrase qui donne envie de lire l'article, entre soixante-dix et cent quatre-vingts caractères."
+# 70 à 160 caractères : c'est aussi le chapô et la description pour Google et Pinterest.
+description: "À COMPLÉTER : une phrase qui donne envie de lire l'article, entre soixante-dix et cent soixante caractères."
 publie_le: ${date}
 type: ${type}
 # Identifiants : voir src/taxonomie.ts

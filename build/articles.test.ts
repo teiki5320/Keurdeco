@@ -57,7 +57,13 @@ describe('lecture des articles', () => {
   });
 
   it('refuse une description trop courte', () => {
-    expect(() => lireArticle('x', entete('hotspots: [{ produit: a, x: 1, y: 1 }]').replace(/description: .*/, 'description: "Trop court"'))).toThrow(/70 à 180/);
+    expect(() => lireArticle('x', entete('hotspots: [{ produit: a, x: 1, y: 1 }]').replace(/description: .*/, 'description: "Trop court"'))).toThrow(/70 à 160/);
+  });
+
+  it('accepte 160 caractères de description et refuse 161', () => {
+    const source = (n: number) => entete('hotspots: [{ produit: a, x: 1, y: 1 }]').replace(/description: .*/, `description: "${'a'.repeat(n)}"`);
+    expect(lireArticle('x', source(160)).description).toHaveLength(160);
+    expect(() => lireArticle('x', source(161))).toThrow(/70 à 160 caractères \(161\)/);
   });
 
   it('refuse une rubrique inconnue', () => {

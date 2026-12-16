@@ -1,6 +1,6 @@
 ---
 titre: "Décorer un mariage africain"
-description: "Dot, aso ebi, kente : les traditions qui inspirent la fête, puis nos idées pour décorer tables, centres de table, accueil et cadeaux d’invités d’un mariage africain."
+description: "Dot, aso ebi, kente : traditions de fête et nos idées pour décorer tables, centres de table, accueil et cadeaux d’invités d’un mariage africain."
 publie_le: 2026-12-28
 type: guide
 pieces: [cuisine-salle-a-manger]

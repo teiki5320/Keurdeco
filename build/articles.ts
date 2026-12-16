@@ -2,7 +2,7 @@
  * Articles : un fichier Markdown par article dans contenu/articles/<slug>.md, avec un en-tête YAML.
  *
  * En-tête commun :
- *   titre, description (70 à 180 caractères), publie_le (AAAA-MM-JJ),
+ *   titre, description (70 à 160 caractères), publie_le (AAAA-MM-JJ),
  *   type (ambiance | top | guide), pieces[], matieres[], occasions[],
  *   image (nom de l'image, voir build/images.ts), image_alt, image_ia (booléen),
  *   produits[] (identifiants de src/data/produits.json),
@@ -104,7 +104,7 @@ export function lireArticle(slug: string, source: string): Article {
   const type = String(e.type) as TypeArticle;
   if (!(type in TYPES)) throw erreur(`type inconnu « ${type} » (ambiance, top ou guide)`);
   const description = String(e.description).trim();
-  if (description.length < 70 || description.length > 180) throw erreur(`la description doit faire 70 à 180 caractères (${description.length})`);
+  if (description.length < 70 || description.length > 160) throw erreur(`la description doit faire 70 à 160 caractères (${description.length})`);
   const epingles = liste(e.epingles);
   if (epingles.length < 3 || epingles.length > 8) throw erreur(`il faut 3 à 8 titres d'épingles (${epingles.length})`);
 
