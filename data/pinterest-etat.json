@@ -2645,6 +2645,51 @@
       "board_id": "1085719491358932127",
       "publie_le": "2026-12-16",
       "publie_a": "2026-12-16T15:24:19.454Z"
+    },
+    {
+      "id": "conseil-aso-oke-1",
+      "slug": "conseil-aso-oke",
+      "pin_id": "1085719422766479886",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-17",
+      "publie_a": "2026-12-17T10:58:09.388Z"
+    },
+    {
+      "id": "top-paniers-muraux-tresses-1",
+      "slug": "top-paniers-muraux-tresses",
+      "pin_id": "1085719422766479888",
+      "tableau": "paniers",
+      "board_id": "1085719491358932166",
+      "publie_le": "2026-12-17",
+      "publie_a": "2026-12-17T10:58:11.594Z"
+    },
+    {
+      "id": "conseil-entretenir-calebasse-1",
+      "slug": "conseil-entretenir-calebasse",
+      "pin_id": "1085719422766479890",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-17",
+      "publie_a": "2026-12-17T10:58:14.009Z"
+    },
+    {
+      "id": "conseil-tete-de-lit-tissu-africain-1",
+      "slug": "conseil-tete-de-lit-tissu-africain",
+      "pin_id": "1085719422766479894",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-17",
+      "publie_a": "2026-12-17T10:58:16.628Z"
+    },
+    {
+      "id": "conseil-emballer-cadeau-tissu-wax-1",
+      "slug": "conseil-emballer-cadeau-tissu-wax",
+      "pin_id": "1085719422766479897",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-17",
+      "publie_a": "2026-12-17T10:58:18.922Z"
     }
   ]
 }
