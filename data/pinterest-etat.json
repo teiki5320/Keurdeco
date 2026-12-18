@@ -2690,6 +2690,51 @@
       "board_id": "1085719491358932127",
       "publie_le": "2026-12-17",
       "publie_a": "2026-12-17T10:58:18.922Z"
+    },
+    {
+      "id": "symboles-adinkra-signification-1",
+      "slug": "symboles-adinkra-signification",
+      "pin_id": "1085719422766555290",
+      "tableau": "kente",
+      "board_id": "1085719491358932176",
+      "publie_le": "2026-12-18",
+      "publie_a": "2026-12-18T10:33:26.707Z"
+    },
+    {
+      "id": "conseil-linge-de-lit-africain-2",
+      "slug": "conseil-linge-de-lit-africain",
+      "pin_id": "1085719422766555291",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-18",
+      "publie_a": "2026-12-18T10:33:28.923Z"
+    },
+    {
+      "id": "conseil-tissu-ndop-2",
+      "slug": "conseil-tissu-ndop",
+      "pin_id": "1085719422766555293",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-18",
+      "publie_a": "2026-12-18T10:33:31.019Z"
+    },
+    {
+      "id": "indigo-adire-histoire-2",
+      "slug": "indigo-adire-histoire",
+      "pin_id": "1085719422766555295",
+      "tableau": "indigo",
+      "board_id": "1085719491358943581",
+      "publie_le": "2026-12-18",
+      "publie_a": "2026-12-18T10:33:33.278Z"
+    },
+    {
+      "id": "conseil-nettoyer-laiton-bronze-2",
+      "slug": "conseil-nettoyer-laiton-bronze",
+      "pin_id": "1085719422766555296",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-18",
+      "publie_a": "2026-12-18T10:33:35.403Z"
     }
   ]
 }
