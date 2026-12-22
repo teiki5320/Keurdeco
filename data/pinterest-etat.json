@@ -2735,6 +2735,51 @@
       "board_id": "1085719491358932127",
       "publie_le": "2026-12-18",
       "publie_a": "2026-12-18T10:33:35.403Z"
+    },
+    {
+      "id": "conseil-ranger-tissus-wax-1",
+      "slug": "conseil-ranger-tissus-wax",
+      "pin_id": "1085719422766870277",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-22",
+      "publie_a": "2026-12-22T11:37:41.513Z"
+    },
+    {
+      "id": "top-tapis-esprit-africain-1",
+      "slug": "top-tapis-esprit-africain",
+      "pin_id": "1085719422766870278",
+      "tableau": "salon",
+      "board_id": "1085719491358932130",
+      "publie_le": "2026-12-22",
+      "publie_a": "2026-12-22T11:37:43.736Z"
+    },
+    {
+      "id": "conseil-couleurs-avec-indigo-1",
+      "slug": "conseil-couleurs-avec-indigo",
+      "pin_id": "1085719422766870279",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-22",
+      "publie_a": "2026-12-22T11:37:45.991Z"
+    },
+    {
+      "id": "conseil-rideaux-deco-africaine-2",
+      "slug": "conseil-rideaux-deco-africaine",
+      "pin_id": "1085719422766870282",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-22",
+      "publie_a": "2026-12-22T11:37:48.161Z"
+    },
+    {
+      "id": "conseil-aso-oke-2",
+      "slug": "conseil-aso-oke",
+      "pin_id": "1085719422766870283",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-22",
+      "publie_a": "2026-12-22T11:37:50.421Z"
     }
   ]
 }
