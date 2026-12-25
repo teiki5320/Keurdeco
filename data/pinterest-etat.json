@@ -2870,6 +2870,51 @@
       "board_id": "1085719491358932176",
       "publie_le": "2026-12-24",
       "publie_a": "2026-12-24T11:29:21.586Z"
+    },
+    {
+      "id": "conseil-choisir-miroir-deco-africaine-1",
+      "slug": "conseil-choisir-miroir-deco-africaine",
+      "pin_id": "1085719422767093030",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-25",
+      "publie_a": "2026-12-25T11:31:47.785Z"
+    },
+    {
+      "id": "conseil-toile-korhogo-3",
+      "slug": "conseil-toile-korhogo",
+      "pin_id": "1085719422767093034",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-25",
+      "publie_a": "2026-12-25T11:31:50.197Z"
+    },
+    {
+      "id": "conseil-ranger-tissus-wax-3",
+      "slug": "conseil-ranger-tissus-wax",
+      "pin_id": "1085719422767093036",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-25",
+      "publie_a": "2026-12-25T11:31:52.386Z"
+    },
+    {
+      "id": "top-tapis-esprit-africain-3",
+      "slug": "top-tapis-esprit-africain",
+      "pin_id": "1085719422767093037",
+      "tableau": "salon",
+      "board_id": "1085719491358932130",
+      "publie_le": "2026-12-25",
+      "publie_a": "2026-12-25T11:31:54.513Z"
+    },
+    {
+      "id": "conseil-couleurs-avec-indigo-3",
+      "slug": "conseil-couleurs-avec-indigo",
+      "pin_id": "1085719422767093039",
+      "tableau": "general",
+      "board_id": "1085719491358932127",
+      "publie_le": "2026-12-25",
+      "publie_a": "2026-12-25T11:31:56.728Z"
     }
   ]
 }
